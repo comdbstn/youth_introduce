@@ -12,6 +12,9 @@ const inactiveClass =
   "px-3 py-1 rounded-full text-accent2 hover:text-accent3 transition-colors";
 
 export default function LanguageToggle({ current }: LanguageToggleProps) {
+  // 한국어(마케터) 페이지에서는 일본어(풀스택 개발자) 버전으로 넘어가는 JP 버튼을 숨긴다.
+  if (current === "ko") return null;
+
   return (
     <nav
       aria-label="Language"
@@ -20,7 +23,7 @@ export default function LanguageToggle({ current }: LanguageToggleProps) {
       <Link
         href="/"
         hrefLang="ja"
-        className={current === "ko" ? activeClass : inactiveClass}
+        className={inactiveClass}
       >
         JP
       </Link>
