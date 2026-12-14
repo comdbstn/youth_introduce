@@ -2,24 +2,24 @@ import type { SiteContent } from "./types";
 
 const mainValues = [
   {
-    title: "마케팅",
-    subtitle: "Marketing",
-    description: "퍼포먼스·CPC·바이럴·SNS·오프라인까지, 데이터 기반 전략 수립과 실행",
+    title: "사업 운영",
+    subtitle: "Business Operation",
+    description: "대표로 3년, 마케팅 기반 사업 기획·운영, 클라이언트 커뮤니케이션·세무까지 직접",
     icon: "📊",
     gradient: "from-purple-500/20 to-blue-500/20",
   },
   {
-    title: "자동화·개발",
-    subtitle: "Automation & Development",
-    description: "마케팅 자동화 도구 직접 개발(Python·JavaScript), 계측·리포팅·알림 자동화",
-    icon: "⚙️",
+    title: "게임 기획·개발",
+    subtitle: "Game Design & Development",
+    description: "게임 5개 기획·개발, 게임기획전문가 자격, Unity·C#",
+    icon: "🎮",
     gradient: "from-blue-500/20 to-cyan-500/20",
   },
   {
-    title: "게임",
-    subtitle: "Game",
-    description: "게임 제작 경험, 게임기획전문가 자격, 게임 콘테스트 입상",
-    icon: "🎮",
+    title: "자동화·개발",
+    subtitle: "Automation & Development",
+    description: "업무 자동화 도구 직접 개발(Python·JavaScript), 계측·리포팅·알림 자동화",
+    icon: "⚙️",
     gradient: "from-cyan-500/20 to-green-500/20",
   },
 ];
@@ -34,13 +34,13 @@ const subValues = [
   {
     title: "팀 리더십",
     subtitle: "Team Leadership",
-    description: "프로젝트 리드·팀 총괄 실무",
+    description: "프로젝트 리드·팀 총괄 실무, 게임 개발 동아리 운영",
     icon: "👥",
   },
   {
     title: "글로벌",
     subtitle: "Global",
-    description: "한국어·일본어·영어 커뮤니케이션",
+    description: "한국어·일본어·영어 커뮤니케이션, 도쿄게임쇼 2026 부스 통역",
     icon: "🌏",
   },
 ];
@@ -49,8 +49,8 @@ const timelineDataRaw = [
   {
     year: "2020",
     activities: [
-      { text: "2020 게임 콘테스트 입상", highlight: true },
-      { text: "2020 청소년 게임잼 디자인상", highlight: true },
+      { text: "청강대 실기대전 게임개발 분야 입선 「Prolog」", highlight: true },
+      { text: "청소년 게임잼 디자인상 「Mint Condition」", highlight: true },
       "TOWON 건축사무소 인턴",
       "Duoringgo 110",
     ],
@@ -58,7 +58,7 @@ const timelineDataRaw = [
   {
     year: "2021",
     activities: [
-      { text: "2021 부산 인디커넥트 페스티벌", highlight: true },
+      { text: "부산인디커넥트페스티벌(BIC) 출품 「추노」", highlight: true },
       { text: "게임기획전문가 자격 취득", highlight: true },
       "고등학교 졸업",
       "대학 입학",
@@ -106,7 +106,7 @@ const timelineDataRaw = [
   {
     year: "2024",
     activities: [
-      { text: "대기업 음료 브랜드 마케팅 캠페인 실행", highlight: true },
+      "대기업 음료 브랜드 마케팅 캠페인 실행",
       { text: "드림박스 주식회사 월매출 1000만 원 달성", highlight: true },
       { text: "BridgeMarketing 대표이사 수락", highlight: true },
       { text: "양양 DJ 페스티벌 행사 총괄", highlight: true },
@@ -125,6 +125,16 @@ const timelineDataRaw = [
       "주식회사 코버스 대표이사 취임",
     ],
   },
+  {
+    year: "2026",
+    activities: [
+      { text: "「Erebion」 기획·개발, 스팀 출시 준비", highlight: true },
+      { text: "Brackeys Game Jam 2026 「Dress Code」 2,242개 중 92위", highlight: true },
+      { text: "도쿄게임쇼 2026 한국 공동관 부스 통역", highlight: true },
+      "게임 개발 동아리 「Loading」 운영",
+      "한국방송통신대학교 경영학과 졸업",
+    ],
+  },
 ];
 
 // 강조(게임·마케팅) 항목을 각 연도 안에서 위로. 안정 정렬이라 나머지 상대 순서는 유지됨.
@@ -139,6 +149,73 @@ const timelineData = timelineDataRaw.map((entry) => ({
 }));
 
 const portfolioDataRaw = [
+  // 게임 (Game) — 사실 출처 = SelfEsteem career/MASTER_FACTS.md 10/22 줄 · Erebion docs/store/steam_early_access_20261213.md
+  {
+    id: "erebion",
+    title: "Erebion",
+    subtitle: "2D 픽셀 협동 로그라이크 · 스팀 출시 준비 중",
+    period: "2026.09 ~ 현재",
+    url: "https://erebion.vercel.app",
+    description: "최대 4인 온라인 협동 로그라이크. 기획과 프로그래밍을 맡고 있고, 아트는 협업으로 만들고 있습니다.",
+    tech: ["Unity", "C#", "게임 기획", "온라인 협동"],
+    features: [
+      "동굴과 수로 두 스테이지, 12개 층",
+      "보스 6종",
+      "모험가 4명과 각자의 스킬트리",
+      "최대 4인 온라인 협동, 혼자서도 플레이 가능",
+    ],
+    images: [
+      "/portfolio/game/erebion/header.png",
+      "/portfolio/game/erebion/floor.png",
+      "/portfolio/game/erebion/boss.png",
+      "/portfolio/game/erebion/carry.png",
+    ],
+    category: "game",
+  },
+  {
+    id: "dresscode",
+    title: "Dress Code",
+    subtitle: "Brackeys Game Jam 2026",
+    period: "1주 게임잼",
+    url: "https://youth-fox.itch.io/dress-code",
+    description: "Brackeys Game Jam 2026 출품작. 3인 팀에서 메인 기획과 프로그래밍을 맡았습니다.",
+    tech: ["Unity", "C#", "게임 기획"],
+    achievements: [
+      "전체(Overall) 92위 · 출품작 2,242개",
+    ],
+    category: "game",
+  },
+  {
+    id: "chuno",
+    title: "추노",
+    subtitle: "BIC 2021 출품",
+    period: "2021",
+    url: "https://www.youtube.com/watch?v=phAtnGUw3i8",
+    description: "부산인디커넥트페스티벌(BIC) 2021 출품작. 기획과 프로그래밍을 맡았습니다.",
+    tech: ["게임 기획", "프로그래밍"],
+    category: "game",
+  },
+  {
+    id: "prolog",
+    title: "Prolog",
+    subtitle: "청강대 실기대전 게임개발 분야 입선",
+    period: "2020",
+    url: "https://www.youtube.com/watch?v=wzDrHrgeWoA",
+    description: "2020 청강대 실기대전 게임개발 분야 입선작(5위). 아트 기획을 맡았습니다.",
+    tech: ["아트 기획"],
+    category: "game",
+  },
+  {
+    id: "mintcondition",
+    title: "Mint Condition",
+    subtitle: "청소년 게임잼 디자인상",
+    period: "2020",
+    url: "https://www.youtube.com/watch?v=xbpJCIRGNf8",
+    description: "2020 청소년 게임잼 디자인상 수상작. 기획을 맡았습니다.",
+    tech: ["게임 기획"],
+    category: "game",
+  },
+
   // 사업 (Startup)
   {
     id: "korvus",
@@ -681,12 +758,13 @@ const portfolioDataRaw = [
 const categories = [
   { value: "all", label: "전체" },
   { value: "startup", label: "사업 실적" },
-  { value: "marketing", label: "마케팅 실적" },
+  { value: "game", label: "게임" },
   { value: "development", label: "개발 실적" },
+  { value: "marketing", label: "마케팅 실적" },
 ];
 
-// 사업 → 마케팅 → 개발 순으로 노출. sort 는 안정 정렬이라 카테고리 내부 순서는 유지됨.
-const categoryOrder = ["startup", "marketing", "development"];
+// 사업 → 게임 → 개발 → 마케팅 순으로 노출(12/14 윤수 「마케팅이 강조되어있네」 · 「사업한걸 메인으로」). sort 는 안정 정렬이라 카테고리 내부 순서는 유지됨.
+const categoryOrder = ["startup", "game", "development", "marketing"];
 const portfolioData = [...portfolioDataRaw].sort(
   (a, b) => categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category)
 );
@@ -698,18 +776,18 @@ export const ko: SiteContent = {
   hero: {
     name: "정윤수",
     romaji: "정윤수 | Jung Yunsu",
-    role: "zero to one 그로스 마케터",
-    tagline: "퍼포먼스, 바이럴, 오프라인, CPC 모두 소화 가능한 마케팅 인재",
+    role: "zero to one, 직접 사업을 굴려 본 사람",
+    tagline: "마케팅을 기반으로 여러 프로젝트를 세우고 관리해 왔습니다",
     taglineEn: "",
   },
   about: {
-    heading: "zero to one, 마케터",
+    heading: "zero to one, 직접 굴려 본 사람",
     paragraphs: [
-      "「움직이지 않으면 아이디어는 그저 말일 뿐」 — 이 문장이 제가 일하는 방식입니다. 3년간 직접 사업을 운영하며 퍼포먼스·바이럴·SNS 마케팅을 기획부터 실행·계측·개선까지 혼자 끝까지 굴려왔습니다. 대기업 음료 브랜드, 교육기관, 지역 병원 등 업종별 클라이언트의 마케팅 캠페인을 담당했고, 운영하던 사업을 월매출 1,000만 원 규모로 키웠습니다.",
-      "Meta 운용형 광고와 CPC 캠페인, 오프라인 프로모션, 집객 동선 설계가 제 실무 영역입니다. 여기서 멈추지 않고, 마케팅을 더 빠르게 돌리기 위한 자동화 도구를 직접 개발(Python·JavaScript)해 계측·리포팅·개선 속도를 끌어올렸습니다. 전략을 세우는 사람이 도구까지 만들 수 있을 때, 실행은 훨씬 빨라진다고 믿습니다.",
+      "「움직이지 않으면 아이디어는 그저 말일 뿐」 — 이 문장이 제가 일하는 방식입니다. 3년간 대표로 직접 사업을 운영했습니다. 마케팅 대행을 기반으로 기획과 집행, 클라이언트 커뮤니케이션과 세무까지 직접 맡았고 대기업 음료 브랜드와 교육기관, 지역 병원 같은 업종별 클라이언트의 캠페인을 굴리며 운영하던 사업을 월매출 1,000만 원 규모로 키웠습니다.",
+      "그 사이 어둠 속 소개팅 매장과 오사카 에어비앤비, 온라인 소개팅 서비스처럼 작은 사업을 여러 번 처음부터 세워 봤습니다. 일을 더 빨리 돌리려고 자동화 도구도 직접 만들었습니다(Python·JavaScript). 기획하는 사람이 도구까지 만들 수 있으면 실행이 훨씬 빨라진다고 믿습니다.",
     ],
     closing:
-      "무엇보다 저는 어릴 때부터 게임을 직접 만들고 즐겨온 사람입니다. 게임 콘테스트 입상과 부산 인디커넥트 페스티벌을 거치며 쌓은 '만드는 사람'의 감각을, 시장을 읽고 파는 마케팅의 힘과 게임업계 안에서 합치는 것 — 그리고 그 안에서 오래 성장하는 것이 목표입니다. 한국어·일본어로 한일 시장을 잇는 일 또한 제 강점입니다.",
+      "게임은 어릴 때부터 직접 만들어 왔습니다. 부산인디커넥트페스티벌(BIC) 출품과 Brackeys Game Jam 92위(출품작 2,242개)를 거쳐 지금은 협동 로그라이크 「Erebion」의 스팀 출시를 준비하고 있습니다. 사업을 굴려 온 경험을 게임업계 안에서 쓰고 그 안에서 오래 성장하는 것이 목표입니다. 한국어·일본어로 한일 시장을 잇는 일 또한 제 강점입니다.",
     coreValuesTitle: "Core Values",
     mainValues,
     subValues,
@@ -721,7 +799,7 @@ export const ko: SiteContent = {
   },
   portfolio: {
     title: "Portfolio",
-    subtitle: "사업 · 마케팅 · 개발 실적",
+    subtitle: "게임 · 사업 · 개발 · 마케팅",
     categories,
     projects: portfolioData,
     showLess: "접기 ▲",
